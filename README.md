@@ -55,11 +55,11 @@ Before ML took over, I spent four years shipping product: conversational AI at G
 
 | Project | What it is | Built with |
 |:--|:--|:--|
-| **AnimaGo** | AR wildlife game where you spot and catalog animals with your phone camera. Won the Civic Tech Hackathon 2025. | PyTorch · YOLOv8 · SAM · FastAPI |
-| **Ticketdude** | Event management platform with a LLaMA-based assistant. Live on Google Play. | Flutter · Django · Redis |
-| **COE Advising Bot** | The Northeastern advising assistant mentioned above. | React · Flask · OpenAI |
-| **Cloud infra on GCP** | Terraform-built VPCs, load balancers, Cloud SQL and KMS, with Packer images and event-driven Cloud Functions. | Terraform · Packer · GitHub Actions |
-| **Travel chatbot** | Plans an itinerary from your budget and interests. Top 3 of 20+ teams at a company-wide AI hackathon. | Hugging Face · Node · React |
+| **[AnimaGo](https://github.com/Tetraslam/AnimaGo)**<br><sub>[Devpost](https://devpost.com/software/animago) · [BU Spark recap](https://www.bu.edu/spark/2025/03/05/civichacks-2025-recap-a-weekend-of-innovation-collaboration-and-impact/)</sub> | AR wildlife game where you spot and catalog animals with your phone camera. Won the Civic Tech Hackathon 2025. | PyTorch · YOLOv8 · SAM · FastAPI |
+| **[Ticketdude](https://www.ticketdude.app)**<br><sub>[ticketdude.app](https://www.ticketdude.app)</sub> | Event management platform with a LLaMA-based assistant. Live on Google Play. | Flutter · Django · Redis |
+| **[COE Advising Bot](https://coehusky.vercel.app/)**<br><sub>[Live demo](https://coehusky.vercel.app/)</sub> | The Northeastern advising assistant mentioned above. | React · Flask · OpenAI |
+| **[Cloud infra on GCP](https://github.com/Ketan-Keshava-CSYE6225/tf-gcp-infra)**<br><sub>[webapp](https://github.com/Ketan-Keshava-CSYE6225/webapp) · [tf-gcp-infra](https://github.com/Ketan-Keshava-CSYE6225/tf-gcp-infra) · [serverless](https://github.com/Ketan-Keshava-CSYE6225/serverless)</sub> | Terraform-built VPCs, load balancers, Cloud SQL and KMS, with Packer images and event-driven Cloud Functions. | Terraform · Packer · GitHub Actions |
+| **Travel chatbot**<br><sub>Internal, not public</sub> | Plans an itinerary from your budget and interests. Top 3 of 20+ teams at a company-wide AI hackathon. | Hugging Face · Node · React |
 
 <br>
 
