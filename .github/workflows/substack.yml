@@ -18,6 +18,8 @@ jobs:
           feed_list: "https://ketanbuilds.substack.com/feed"
           comment_tag_name: "SUBSTACK-POST-LIST"
           max_post_count: 3
+          user_agent: "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+          accept_header: "application/rss+xml, application/xml;q=0.9, */*;q=0.8"
           commit_message: "Update latest Substack posts"
           committer_username: "github-actions[bot]"
           committer_email: "41898282+github-actions[bot]@users.noreply.github.com"
