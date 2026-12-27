@@ -102,9 +102,11 @@ I publish a short post every day on <a href="https://ketanbuilds.substack.com"><
 
 **Latest**
 
+<!-- SUBSTACK-POST-LIST:START -->
 - [I Built a 22-Line Search Engine for My Notes. It Beat Keyword Search 6 to 1.](https://ketanbuilds.substack.com/p/i-built-a-22-line-search-engine-for)
 - [I Asked AI to Scale a Christmas Recipe for 14 People. The Math Was Perfect. The Pans Were Not.](https://ketanbuilds.substack.com/p/i-asked-ai-to-scale-a-christmas-recipe)
 - [I Turned Sentences Into Numbers. "Happy" and "Not Happy" Came Out Almost the Same.](https://ketanbuilds.substack.com/p/i-turned-sentences-into-numbers-happy)
+<!-- SUBSTACK-POST-LIST:END -->
 
 <sub><a href="https://ketanbuilds.substack.com/subscribe">Subscribe</a> · <a href="https://ketanbuilds.substack.com/archive">All posts</a></sub>
 
