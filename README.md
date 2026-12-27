@@ -8,7 +8,7 @@
   <a href="https://ketankeshav.in">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/ketan-keshav/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://medium.com/@ketan.keshav7">Medium</a> &nbsp;·&nbsp;
-  <a href="https://substack.com/@ketankeshava">Substack</a> &nbsp;·&nbsp;
+  <a href="https://ketanbuilds.substack.com">Substack</a> &nbsp;·&nbsp;
   <a href="mailto:keshava.ke@northeastern.edu">Email</a>
 </p>
 
@@ -17,6 +17,8 @@ I build machine learning systems that have to keep working after the demo.
 I'm a Senior ML Engineer at **EY** in Dallas, where I work on the platform our teams use to fine-tune and align small language models. Before that I spent a year and a half at **Apnimed**, turning raw overnight sensor data into sleep stages for a clinical product. The chart above is a hypnogram. My models there produced about 34,000 of them.
 
 Before ML took over, I spent four years shipping product: conversational AI at Gupshup, lending tools at KreditBee, and a lot of React along the way. I have an M.S. in Software Engineering from Northeastern.
+
+Outside work, I send fixes to open source projects like Uber's NilAway, curl, Istio and Quarkus, and I write a short post every day about what I'm testing with LLMs.
 
 <br>
 
@@ -36,6 +38,30 @@ Before ML took over, I spent four years shipping product: conversational AI at G
 - **SLM training platform at EY.** Config-driven SFT and PEFT (LoRA/QLoRA) pipelines, versioned training recipes, and DPO post-training alignment.
 - **An agent with a human in the loop.** Reads Teams meeting recaps and proposes RAID log entries. A person approves each one before anything is written.
 - **Advising bot at Northeastern.** Designed it in-house after vendor pilots fell short. It now answers questions for 10K+ graduate students.
+
+<br>
+
+## Open source
+
+Outside my day job, I fix bugs in tools other engineers depend on. So far that's **18 pull requests across 14 projects**, from Uber and Google to curl, Istio and Quarkus. I like the small, sharp ones: reproduce the bug, write the failing test, fix it, and explain it well enough that a maintainer can merge it in five minutes.
+
+<table>
+  <tr><th align="left">Project</th><th align="left">What I fixed</th><th align="left">Status</th></tr>
+  <tr><td><a href="https://github.com/uber-go/nilaway"><b>uber-go/nilaway</b></a><br><sub>Uber's nil-panic checker for Go</sub></td><td>Taught the analyzer that slicing guarded by a <code>len</code>/<code>cap</code> check can't panic. Net 86 fewer reports on the Go standard library.</td><td><a href="https://github.com/uber-go/nilaway/pull/610"><img src="https://img.shields.io/github/pulls/detail/state/uber-go/nilaway/610?label=%23610&style=flat-square" alt="uber-go/nilaway #610 status"></a></td></tr>
+  <tr><td><a href="https://github.com/curl/curl"><b>curl/curl</b></a><br><sub>curl</sub></td><td>After a failed <code>--etag-save</code>, the next <code>--next</code> request went to the previous URL with its credentials. Fixed the state reset and added two tests.</td><td><a href="https://github.com/curl/curl/pull/24697"><img src="https://img.shields.io/github/pulls/detail/state/curl/curl/24697?label=%2324697&style=flat-square" alt="curl/curl #24697 status"></a></td></tr>
+  <tr><td><a href="https://github.com/istio/istio"><b>istio/istio</b></a><br><sub>Service mesh</sub></td><td>Stopped istio-cni from logging an expected pod-deletion race as a warning.</td><td><a href="https://github.com/istio/istio/pull/63613"><img src="https://img.shields.io/github/pulls/detail/state/istio/istio/63613?label=%2363613&style=flat-square" alt="istio/istio #63613 status"></a></td></tr>
+  <tr><td><a href="https://github.com/quarkusio/quarkus"><b>quarkusio/quarkus</b></a><br><sub>Java framework</sub></td><td>An exception with no message caused an NPE, so clients got a 500 even with a custom exception mapper.</td><td><a href="https://github.com/quarkusio/quarkus/pull/59632"><img src="https://img.shields.io/github/pulls/detail/state/quarkusio/quarkus/59632?label=%2359632&style=flat-square" alt="quarkusio/quarkus #59632 status"></a></td></tr>
+  <tr><td><a href="https://github.com/googleapis/release-please"><b>googleapis/release-please</b></a><br><sub>Google's release automation</sub></td><td>Unescaped HTML in a breaking-change note broke the release PR, so some packages never shipped.</td><td><a href="https://github.com/googleapis/release-please/pull/3017"><img src="https://img.shields.io/github/pulls/detail/state/googleapis/release-please/3017?label=%233017&style=flat-square" alt="googleapis/release-please #3017 status"></a></td></tr>
+  <tr><td><a href="https://github.com/OWASP/DockSec"><b>OWASP/DockSec</b></a><br><sub>OWASP Docker security scanner</sub></td><td>Versioned JSON Schema for the scanner's output, so CI pipelines can tell when the format changes. 619 tests pass.</td><td><a href="https://github.com/OWASP/DockSec/pull/305"><img src="https://img.shields.io/github/pulls/detail/state/OWASP/DockSec/305?label=%23305&style=flat-square" alt="OWASP/DockSec #305 status"></a></td></tr>
+  <tr><td><a href="https://github.com/neomjs/neo"><b>neomjs/neo</b></a><br><sub>JavaScript UI framework</sub></td><td><code>setValues()</code> left unlisted checkboxes checked, and they were sent on the next submit.</td><td><a href="https://github.com/neomjs/neo/pull/24853"><img src="https://img.shields.io/github/pulls/detail/state/neomjs/neo/24853?label=%2324853&style=flat-square" alt="neomjs/neo #24853 status"></a></td></tr>
+  <tr><td><a href="https://github.com/LearningCircuit/local-deep-research"><b>LearningCircuit/local-deep-research</b></a><br><sub>Local AI research assistant</sub></td><td>Rewrote a broken 320px mobile Playwright test so it actually checks the PDF storage dialog.</td><td><a href="https://github.com/LearningCircuit/local-deep-research/pull/11686"><img src="https://img.shields.io/github/pulls/detail/state/LearningCircuit/local-deep-research/11686?label=%2311686&style=flat-square" alt="LearningCircuit/local-deep-research #11686 status"></a></td></tr>
+  <tr><td><a href="https://github.com/Django-CRM/Django-CRM"><b>Django-CRM/Django-CRM</b></a><br><sub>Open-source CRM</sub></td><td>Unit tests for three untested frontend helpers. Full suite: 2,527 tests passing.</td><td><a href="https://github.com/Django-CRM/Django-CRM/pull/1096"><img src="https://img.shields.io/github/pulls/detail/state/Django-CRM/Django-CRM/1096?label=%231096&style=flat-square" alt="Django-CRM/Django-CRM #1096 status"></a></td></tr>
+  <tr><td><a href="https://github.com/graphistry/pygraphistry"><b>graphistry/pygraphistry</b></a><br><sub>GPU graph analytics</sub></td><td>Native regex matching in the Polars engine, which used to refuse it. 16 ms on 200k nodes.</td><td><a href="https://github.com/graphistry/pygraphistry/pull/2992"><img src="https://img.shields.io/github/pulls/detail/state/graphistry/pygraphistry/2992?label=%232992&style=flat-square" alt="graphistry/pygraphistry #2992 status"></a></td></tr>
+  <tr><td><a href="https://github.com/zellij-org/zellij"><b>zellij-org/zellij</b></a><br><sub>Rust terminal workspace</sub></td><td>Kitty-protocol images from <code>chafa</code> failed with "invalid base64 payload". Now they render.</td><td><a href="https://github.com/zellij-org/zellij/pull/6220"><img src="https://img.shields.io/github/pulls/detail/state/zellij-org/zellij/6220?label=%236220&style=flat-square" alt="zellij-org/zellij #6220 status"></a></td></tr>
+  <tr><td><a href="https://github.com/mxsm/rocketmq-rust"><b>mxsm/rocketmq-rust</b></a><br><sub>Rust port of Apache RocketMQ</sub></td><td>Corrected the docs on when the schedule service records offsets.</td><td><a href="https://github.com/mxsm/rocketmq-rust/pull/15939"><img src="https://img.shields.io/github/pulls/detail/state/mxsm/rocketmq-rust/15939?label=%2315939&style=flat-square" alt="mxsm/rocketmq-rust #15939 status"></a></td></tr>
+</table>
+
+<sub>Status badges update live. Also in review: three PRs to <a href="https://github.com/uutils/coreutils/pulls?q=is%3Apr+author%3AKetanKeshava">uutils/coreutils</a> (GNU coreutils in Rust) and three to <a href="https://github.com/maziyarpanahi/openmed/pulls?q=is%3Apr+author%3AKetanKeshava">openmed</a>. <a href="https://github.com/search?q=author%3AKetanKeshava+is%3Apr+-user%3AKetanKeshava&type=pullrequests">See every PR →</a></sub>
 
 <br>
 
@@ -63,6 +89,27 @@ Before ML took over, I spent four years shipping product: conversational AI at G
 
 <br>
 
+## Ketan Builds, my daily notebook
+
+I publish a short post every day on <a href="https://ketanbuilds.substack.com"><b>Ketan Builds</b></a>. Each one is a small experiment on how language models actually behave, run on my own laptop, with real numbers and the parts that didn't work. Usually it's ChatGPT against a small local model. On Saturdays I ship something.
+
+**Good places to start**
+
+- [I Built a 22-Line Search Engine for My Notes. It Beat Keyword Search 6 to 1.](https://ketanbuilds.substack.com/p/i-built-a-22-line-search-engine-for)
+- ["Think Step by Step" Took a Small AI From 1 Right Answer to 14. ChatGPT Didn't Need It at All.](https://ketanbuilds.substack.com/p/think-step-by-step-took-a-small-ai)
+- [I Asked an AI for Clean Data 20 Times. It Was Perfect Every Time, and Wrong 19 Times.](https://ketanbuilds.substack.com/p/i-asked-an-ai-for-clean-data-20-times)
+- [I Asked an Untrained AI the Capital of France. It Said Indianapolis.](https://ketanbuilds.substack.com/p/i-asked-an-untrained-ai-the-capital)
+
+**Latest**
+
+- [I Built a 22-Line Search Engine for My Notes. It Beat Keyword Search 6 to 1.](https://ketanbuilds.substack.com/p/i-built-a-22-line-search-engine-for)
+- [I Asked AI to Scale a Christmas Recipe for 14 People. The Math Was Perfect. The Pans Were Not.](https://ketanbuilds.substack.com/p/i-asked-ai-to-scale-a-christmas-recipe)
+- [I Turned Sentences Into Numbers. "Happy" and "Not Happy" Came Out Almost the Same.](https://ketanbuilds.substack.com/p/i-turned-sentences-into-numbers-happy)
+
+<sub><a href="https://ketanbuilds.substack.com/subscribe">Subscribe</a> · <a href="https://ketanbuilds.substack.com/archive">All posts</a></sub>
+
+<br>
+
 ## What I work with
 
 <p>
@@ -77,13 +124,9 @@ On the ML side: Hugging Face Transformers, PEFT (LoRA, QLoRA), SFT and DPO, NVID
 
 <br>
 
-## Writing
+## Older essays
 
-I write about engineering, and about why big software projects fail.
-
-- [The $630 Million Lesson: How Organizational Failure Sank Healthcare.gov](https://medium.com/@ketan.keshav7/the-630-million-lesson-how-organizational-failure-sank-healthcare-gov-b73c2ce0ce06)
-- [The £10 Billion Question: How the World's Biggest IT Project Imploded](https://medium.com/@ketan.keshav7/the-10-billion-question-how-the-worlds-biggest-it-project-imploded-0bb0235cd122)
-- [The Enterprise UI Playbook: Building an In-House Component System](https://medium.com/@ketan.keshav7/the-enterprise-ui-playbook-building-an-in-house-component-system-for-accelerated-client-delivery-850460596c66)
+Before the daily notebook, I wrote longer pieces on Medium about why big software projects fail. Two favorites: [How Organizational Failure Sank Healthcare.gov](https://medium.com/@ketan.keshav7/the-630-million-lesson-how-organizational-failure-sank-healthcare-gov-b73c2ce0ce06) and [How the World's Biggest IT Project Imploded](https://medium.com/@ketan.keshav7/the-10-billion-question-how-the-worlds-biggest-it-project-imploded-0bb0235cd122).
 
 <br>
 
@@ -93,4 +136,4 @@ I wrote my first app at 14 and have won 25+ hackathons since. I also spent years
 
 <br>
 
-<sub>If you're working on ML infrastructure, applied AI in healthcare, or anything that sits between models and real users, I'd like to hear about it.</sub>
+**Let's talk.** If you're hiring for ML infrastructure, applied AI, or anything that sits between models and real users, I'd like to hear about it. The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/ketan-keshav/) or [email](mailto:keshava.ke@northeastern.edu).
