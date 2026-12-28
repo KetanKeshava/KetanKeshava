@@ -79,7 +79,7 @@ Outside my day job, I fix bugs in tools other engineers depend on. So far that's
 
 ## Certifications
 
-Five Databricks certifications in under two months, covering the full path from data to deployed models.
+Five Databricks certifications in under two months, covering the full path from data to deployed models, plus Microsoft's Azure AI Fundamentals.
 
 | Certification | Issued | |
 |:--|:--|:--|
@@ -88,6 +88,7 @@ Five Databricks certifications in under two months, covering the full path from 
 | **Databricks Certified Machine Learning Engineer Associate** | Oct 2026 | [Verify](https://credentials.databricks.com/198149820) |
 | **Databricks Certified Data Engineer Associate** | Dec 2026 | [Verify](https://credentials.databricks.com/203741312) |
 | **Databricks Certified Data Analyst Associate** | Dec 2026 | [Verify](https://credentials.databricks.com/202113133) |
+| **Microsoft Certified: Azure AI Fundamentals** | Dec 2026 | [Verify](https://learn.microsoft.com/en-us/users/ketankeshava-3340/credentials/8f3ead39fe6dd2cb) |
 
 <br>
 
