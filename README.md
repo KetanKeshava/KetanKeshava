@@ -12,6 +12,10 @@
   <a href="mailto:keshava.ke@northeastern.edu">Email</a>
 </p>
 
+<p>
+  <a href="https://learn.microsoft.com/en-us/users/ketankeshava-3340/credentials/8f3ead39fe6dd2cb"><img src="https://img.shields.io/badge/Microsoft_Certified-Azure_AI_Fundamentals-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft Certified: Azure AI Fundamentals"></a>
+</p>
+
 I build machine learning systems that have to keep working after the demo.
 
 I'm a Senior ML Engineer at **EY** in Dallas, where I work on the platform our teams use to fine-tune and align small language models. Before that I spent a year and a half at **Apnimed**, turning raw overnight sensor data into sleep stages for a clinical product. The chart above is a hypnogram. My models there produced about 34,000 of them.
