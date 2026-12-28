@@ -77,6 +77,20 @@ Outside my day job, I fix bugs in tools other engineers depend on. So far that's
 
 <br>
 
+## Certifications
+
+Five Databricks certifications in under two months, covering the full path from data to deployed models.
+
+| Certification | Issued | |
+|:--|:--|:--|
+| **Databricks Certified Machine Learning Professional** | Nov 2026 | [Verify](https://credentials.databricks.com/201965608) |
+| **Databricks Certified Generative AI Engineer Associate** | Nov 2026 | [Verify](https://credentials.databricks.com/201238266) |
+| **Databricks Certified Machine Learning Engineer Associate** | Oct 2026 | [Verify](https://credentials.databricks.com/198149820) |
+| **Databricks Certified Data Engineer Associate** | Dec 2026 | [Verify](https://credentials.databricks.com/203741312) |
+| **Databricks Certified Data Analyst Associate** | Dec 2026 | [Verify](https://credentials.databricks.com/202113133) |
+
+<br>
+
 ## Some things I've built
 
 | Project | What it is | Built with |
