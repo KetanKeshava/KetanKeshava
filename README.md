@@ -9,11 +9,8 @@
   <a href="https://www.linkedin.com/in/ketan-keshav/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://medium.com/@ketan.keshav7">Medium</a> &nbsp;·&nbsp;
   <a href="https://ketanbuilds.substack.com">Substack</a> &nbsp;·&nbsp;
+  <a href="https://www.credential.net/profile/ketank598082/wallet">Certifications</a> &nbsp;·&nbsp;
   <a href="mailto:keshava.ke@northeastern.edu">Email</a>
-</p>
-
-<p>
-  <a href="https://learn.microsoft.com/en-us/users/ketankeshava-3340/credentials/8f3ead39fe6dd2cb"><img src="https://img.shields.io/badge/Microsoft_Certified-Azure_AI_Fundamentals-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft Certified: Azure AI Fundamentals"></a>
 </p>
 
 I build machine learning systems that have to keep working after the demo.
