@@ -119,9 +119,9 @@ I publish a short post every day on <a href="https://ketanbuilds.substack.com"><
 **Latest**
 
 <!-- SUBSTACK-POST-LIST:START -->
-- [I Built a 22-Line Search Engine for My Notes. It Beat Keyword Search 6 to 1.](https://ketanbuilds.substack.com/p/i-built-a-22-line-search-engine-for)
-- [I Asked AI to Scale a Christmas Recipe for 14 People. The Math Was Perfect. The Pans Were Not.](https://ketanbuilds.substack.com/p/i-asked-ai-to-scale-a-christmas-recipe)
-- [I Turned Sentences Into Numbers. "Happy" and "Not Happy" Came Out Almost the Same.](https://ketanbuilds.substack.com/p/i-turned-sentences-into-numbers-happy)
+- [I Gave a Small AI a Calculator. It Used It to Write a Haiku.](https://ketanbuilds.substack.com/p/i-gave-a-small-ai-a-calculator-it)
+- [I Made My First Real API Call to an AI. The Answer Was the Least Interesting Part.](https://ketanbuilds.substack.com/p/i-made-my-first-real-api-call-to)
+- [I Told My AI &quot;Say I Don&#39;t Know If It&#39;s Not in the Notes.&quot; It Said &quot;I Don&#39;t Know&quot; to Everything.](https://ketanbuilds.substack.com/p/i-told-my-ai-say-i-dont-know-if-its)
 <!-- SUBSTACK-POST-LIST:END -->
 
 <sub><a href="https://ketanbuilds.substack.com/subscribe">Subscribe</a> · <a href="https://ketanbuilds.substack.com/archive">All posts</a></sub>
