@@ -44,7 +44,7 @@ Outside work, I send fixes to open source projects like Uber's NilAway, curl, Is
 
 ## Open source
 
-Outside my day job, I fix bugs in tools other engineers depend on. So far that's **27 pull requests across 19 projects, 9 of them merged**, from Uber and Google to curl, Istio and Quarkus. I like the small, sharp ones: reproduce the bug, write the failing test, fix it, and explain it well enough that a maintainer can merge it in five minutes.
+Outside my day job, I fix bugs in tools other engineers depend on. So far that's **34 pull requests across 23 projects, 11 of them merged**, from Uber and Google to curl, Istio and Quarkus. I like the small, sharp ones: reproduce the bug, write the failing test, fix it, and explain it well enough that a maintainer can merge it in five minutes.
 
 <table>
   <tr><th align="left">Project</th><th align="left">What I fixed</th><th align="left">Status</th></tr>
